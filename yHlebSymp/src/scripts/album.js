@@ -5,7 +5,7 @@ createSlides();
 
 function createSlides() {
 	//set b to equal the number of photos in "album" folder
-	const b = 10;
+	const b = 33;
 
 	for (let i = 1; i <= b; i++) {
 		let newSlide = document.createElement("div");
